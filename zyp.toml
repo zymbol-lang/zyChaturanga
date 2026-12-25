@@ -1,7 +1,7 @@
 [package]
 name = "chaturanga"
 version = "0.1.0"
-engine = ">=0.0.9"
+engine = ">=0.0.13"
 desc = "Chaturanga, the ancestor of chess — written in Sanskrit, with the historical rules and an alpha-beta opponent"
 license = "AGPL-3.0-only"
 
